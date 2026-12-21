@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>یلدای من و تو</title>
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="هدیهٔ شب یلدا به فارسی با ظاهر پیکسلی و صفحهٔ قدیمی CRT: آسمان شب و ماه، دسته‌گل و پروانه، میز یلدا، فال حافظ با تعبیر و موسیقی. لقب انتخاب می‌شود و لینک هدیه ساخته می‌شود.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#16094c">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Noto+Nastaliq+Urdu&family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="night.css">
+<script defer src="night.js"></script>
+<script defer src="gift.js"></script>
+</head>
+<body><div class="exposure" aria-hidden="true"></div>
+<svg class="symbols" aria-hidden="true"><defs>
+<symbol id="love" viewBox="0 0 15 13"><path fill="#500f43" d="M2 0H6V1H7V2H8V1H9V0H13V1H14V2H15V6H14V7H13V8H12V9H11V10H10V11H9V12H8V13H7V12H6V11H5V10H4V9H3V8H2V7H1V6H0V2H1V1H2Z"/><path fill="#fb4270" d="M2 2H3V1H6V2H7V3H8V2H9V1H12V2H13V3H14V6H13V7H12V8H11V9H10V10H9V11H8V12H7V11H6V10H5V9H4V8H3V7H2V6H1V3H2Z"/><path fill="#c42059" d="M2 5H3V6H4V7H5V8H6V9H9V8H10V7H11V6H12V5H13V3H14V6H13V7H12V8H11V9H10V10H9V11H8V12H7V11H6V10H5V9H4V8H3V7H2Z"/><path fill="#ffb5b4" d="M2 3H3V2H6V3H4V4H3V5H2ZM9 2H12V3H9Z"/><path fill="#fff5cf" d="M3 2H5V3H4V4H3Z"/></symbol>
+<symbol id="wing" viewBox="0 0 12 16"><path fill="#180d43" d="M0 0H4V1H6V2H8V3H9V4H10V6H11V8H12V13H10V15H8V16H5V15H4V14H3V11H4V10H2V9H1V6H0Z"/><path fill="#2162db" d="M2 2H5V3H7V4H9V6H10V8H11V10H5V9H3V7H2ZM5 11H10V13H9V14H6V13H5Z"/><path fill="#24caff" d="M3 2H5V3H7V4H8V5H9V7H10V9H9V8H8V7H6V6H5V5H4V4H3ZM3 6H5V7H7V8H8V9H5V8H4V7H3ZM5 11H9V12H8V13H6V12H5Z"/><path fill="#c2ffff" d="M1 1H3V2H1ZM1 3H2V4H1ZM4 3H6V4H4ZM6 4H7V5H6ZM4 12H5V13H4ZM6 14H7V15H6Z"/></symbol>
+</defs></svg>
+<div class="land" aria-hidden="true"></div>
+<div class="moon" aria-hidden="true"><svg viewBox="0 0 28 28"><path fill="#ffbb74" d="M9 2H14V3H11V5H9V7H8V10H7V14H8V16H9V18H11V20H14V21H20V20H22V19H24V17H25V15H26V20H25V22H23V24H20V26H17V27H10V26H7V25H5V23H3V20H2V17H1V10H2V8H3V6H5V4H7V3H9Z"/><path fill="#fff3b7" d="M9 2H14V3H11V5H9V7H8V10H7V14H8V16H9V18H11V20H14V21H20V20H22V19H24V17H25V15H26V18H25V20H24V21H22V23H19V24H15V25H10V24H8V23H6V21H4V18H3V15H2V10H3V8H4V6H5V4H7V3H9Z"/></svg></div>
+<div id="sky" aria-hidden="true"></div>
+<button id="sound" aria-label="پخش موسیقی" title="پخش موسیقی" aria-pressed="false"><svg viewBox="0 0 22 22" aria-hidden="true"><path fill="currentColor" d="M6 4H10V3H14V2H19V15H18V16H14V15H13V13H14V12H17V7H14V8H10V9H8V18H7V19H3V18H2V16H3V15H6Z"/><path id="mute" stroke="#ff98ae" stroke-width="2" d="M2 2L20 20"/></svg></button>
+<main>
+<section id="maker" class="scene" hidden>
+<div class="keepsake" aria-hidden="true"><span class="pic"></span>
+ <span class="butterfly"><svg viewBox="0 0 26 18"><use href="#wing" width="12" height="16"/><use href="#wing" width="12" height="16" transform="translate(26) scale(-1 1)"/></svg></span>
+ <svg class="tiny one"><use href="#love"/></svg><svg class="tiny two"><use href="#love"/></svg></div>
+<div class="paper">
+ <form id="create"><h1 tabindex="-1">هدیهٔ شب یلدا</h1>
+  <fieldset><legend>چی صداش می‌کنی؟</legend>
+   <div class="choices">
+    <label><input type="radio" name="name" value="عشق من" checked><span>عشق من</span></label>
+    <label><input type="radio" name="name" value="قشنگم"><span>قشنگم</span></label>
+    <label><input type="radio" name="name" value="جان دلم"><span>جان دلم</span></label>
+   </div>
+   <label class="custom"><input type="radio" id="personal" name="name" value=""><span>خودم می‌نویسم</span></label>
+   <input type="text" id="nickname" aria-label="اسم یا لقب دلخواه" maxlength="32" autocomplete="off" placeholder="اسم یا لقب دلخواه" dir="auto">
+  </fieldset>
+  <p id="error" role="alert"></p>
+  <button class="action" type="submit">ساخت لینک هدیه <svg aria-hidden="true"><use href="#love"/></svg></button>
+ </form>
+ <div id="ready" hidden>
+  <h1 tabindex="-1">هدیه‌ت آماده‌ست!</h1>
+  <p>برای <bdi id="chosen"></bdi></p>
+  <input id="url" aria-label="لینک هدیه" type="text" dir="ltr" readonly>
+  <div class="send"><button id="copy" class="action">کپی لینک</button><button id="share" class="action" hidden>اشتراک‌گذاری</button></div>
+  <p id="notice" role="status"></p>
+  <div class="extras"><button id="preview">پیش‌نمایش هدیه</button><button id="change">تغییر لقب</button></div>
+ </div>
+</div>
+</section>
+<section id="gift" class="scene" hidden>
+<header><div class="ornament" aria-hidden="true"><svg><use href="#love"/></svg></div>
+<h1 tabindex="-1">یلدات مبارک، <em id="recipient" dir="auto"></em></h1>
+<p>کنار تو، بلندترین شب سال هم کوتاهه.</p></header>
+<button id="take" aria-label="گرفتن دسته‌گل">
+<span class="flowers"><span class="pic" role="img" aria-label="دسته‌گل لیلیوم صورتی با پاپیون شیری"></span><span class="words" aria-hidden="true"></span>
+<span class="butterfly" aria-hidden="true"><svg viewBox="0 0 26 18"><use href="#wing" width="12" height="16"/><use href="#wing" width="12" height="16" transform="translate(26) scale(-1 1)"/><path d="M12 6H14V14H12ZM11 4H12V6H11ZM14 4H15V6H14Z" fill="#240e3f"/></svg></span></span>
+<span class="action"><span>گرفتن دسته‌گل</span><svg aria-hidden="true"><use href="#love"/></svg></span>
+</button>
+</section>
+<section id="feast" class="scene" hidden>
+<header aria-live="polite"><div class="ornament" aria-hidden="true"><svg><use href="#love"/></svg></div>
+<h1 tabindex="-1" id="invitation">فال <em>حافظ</em></h1><p id="instruction">روی دیوان حافظ بزن.</p></header>
+<div class="supper"><div class="pic" role="img" aria-label="میز شب یلدا با انار، هندوانه، چای و شمع"></div>
+<button id="book" aria-label="دیوان حافظ"><span>دیوان حافظ</span></button></div>
+<button id="draw" class="action" hidden>نیت کردم، فال بگیر</button>
+</section>
+<section id="reading" class="scene" hidden>
+<article><div class="ornament" aria-hidden="true"><svg><use href="#love"/></svg></div>
+<h1 tabindex="-1">فال تو</h1>
+<blockquote><div id="first"></div><div id="second"></div></blockquote>
+<div id="source"></div>
+<div class="line" aria-hidden="true">✦</div>
+<h2>تعبیر فالت</h2><p id="message"></p></article>
+<button class="action" id="again">یه فال دیگه</button>
+<button id="start">از اول ببین</button>
+</section>
+</main>
+</body>
+</html>
